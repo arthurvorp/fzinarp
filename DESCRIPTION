@@ -1,0 +1,15 @@
+Package: fzinarp
+Type: Package
+Title: ZINAR(p) Model Fitting and Sampling
+Version: 0.1.0
+Authors@R: c(person(given = 'Aldo William', family = 'Medina Garay', email = 'aldo.garay@ufpe.br', role = 'aut'),
+             person(given = 'Arthur', family = 'Vasconcelos de Oliveira Roman Porciúncula', email = 'arthur.vorporciuncula@ufpe.br', role = c('aut','cre')))
+Maintainer: Arthur Vasconcelos de Oliveira Roman Porciúncula <arthur.vorporciuncula@ufpe.br>
+Description: Generates Samples of p-Order Integer Valued Autoregressive Processes with Zero-Inflated Innovations (ZINAR(P)) and Estimates its Parameters as described in Bertail et al. (2024) <doi:10.1080/02331888.2024.2344670>.
+Imports: VGAM, gamlss.dist, stats, graphics, progress
+License: GPL-3
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+NeedsCompilation: no
+Author: Aldo William Medina Garay [aut],
+  Arthur Vasconcelos de Oliveira Roman Porciúncula [aut, cre]
