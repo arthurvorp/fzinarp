@@ -13,3 +13,5 @@ RoxygenNote: 7.3.3
 NeedsCompilation: no
 Author: Aldo William Medina Garay [aut],
   Arthur Vasconcelos de Oliveira Roman Porciúncula [aut, cre]
+URL: https://github.com/arthurvorp/fzinarp
+BugReports: https://github.com/arthurvorp/fzinarp/issues
