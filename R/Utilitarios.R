@@ -923,8 +923,8 @@ EM=function(y,p,family,model="zinar",initial=NULL,tol=1e-4,iter=1000)
     alpha = a,
     rho = r,
     mu = th[1],
-    aic_m = aic_m,
-    bic_m = bic_m
+    aicm = aicm,
+    bicm = bicm
   )
   } else {
     saida <- list(
